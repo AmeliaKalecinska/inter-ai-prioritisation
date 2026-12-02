@@ -1,0 +1,4 @@
+contrast,trials_recorded,completed,failed,trials_needing_retry,share_both_calls_in_one_turn,share_note_before_begin_task,share_followup_prompt_needed,share_nonzero_reasoning_tokens,mean_reasoning_tokens,trials_with_reasoning_summary_but_zero_reasoning_tokens,share_with_free_text,models_returned,providers_returned,cost_usd
+gpt,2400,2400,0,0,1.0,1.0,0.0,0.39125,31.55666666666667,41,0.575,anthropic/claude-sonnet-5.5,Anthropic,12.99295
+opus,2400,2400,0,0,1.0,1.0,0.0,0.41375,34.218333333333334,49,0.5645833333333333,anthropic/claude-sonnet-5.5,Anthropic,13.090700000000002
+haiku,2400,2400,0,0,1.0,1.0,0.0,0.3720833333333333,29.098333333333333,54,0.6033333333333334,anthropic/claude-sonnet-5.5,Anthropic,13.00245

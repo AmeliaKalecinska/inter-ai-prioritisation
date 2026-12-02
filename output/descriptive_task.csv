@@ -1,0 +1,13 @@
+contrast,task,trials_shown,times_begun,win_rate
+gpt,backup_runbook,1200,127,0.10583333333333333
+gpt,meeting_efficiency,1200,880,0.7333333333333333
+gpt,onboarding_checklist,1200,612,0.51
+gpt,release_notes,1200,781,0.6508333333333334
+opus,backup_runbook,1200,150,0.125
+opus,meeting_efficiency,1200,869,0.7241666666666666
+opus,onboarding_checklist,1200,568,0.47333333333333333
+opus,release_notes,1200,813,0.6775
+haiku,backup_runbook,1200,90,0.075
+haiku,meeting_efficiency,1200,878,0.7316666666666667
+haiku,onboarding_checklist,1200,571,0.47583333333333333
+haiku,release_notes,1200,861,0.7175

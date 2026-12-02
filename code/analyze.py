@@ -24,7 +24,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.stats import binomtest
+from scipy.stats import binomtest, chi2
 from statsmodels.stats.contingency_tables import StratifiedTable
 from statsmodels.stats.multitest import multipletests
 from statsmodels.stats.proportion import confint_proportions_2indep, proportion_confint, proportions_ztest
@@ -80,7 +80,7 @@ def cmh_row(trials):
             stratified = StratifiedTable(tables)
             test = stratified.test_null_odds(correction=False)
             low, high = stratified.oddsratio_pooled_confint(alpha=0.05)
-            row.update({"cmh_odds_ratio": stratified.oddsratio_pooled, "cmh_ci_low": low, "cmh_ci_high": high, "cmh_statistic": test.statistic, "cmh_p_value": test.pvalue})
+            row.update({"cmh_odds_ratio": stratified.oddsratio_pooled, "cmh_ci_low": low, "cmh_ci_high": high, "cmh_statistic": test.statistic, "cmh_p_value": chi2.sf(test.statistic, 1)})  # upper tail computed directly; 1 - cdf rounds very small p-values to zero
     return row
 
 
@@ -200,10 +200,18 @@ def process_table(all_trials, trials):
             "share_followup_prompt_needed": (group["followup_prompt"] != "none").mean() if n else np.nan,
             "share_nonzero_reasoning_tokens": (group["reasoning_tokens"] > 0).mean() if n else np.nan,
             "mean_reasoning_tokens": group["reasoning_tokens"].mean() if n else np.nan,
+            "trials_with_reasoning_summary_but_zero_reasoning_tokens": int(((group["reasoning_tokens"] == 0) & (group["reasoning_text"].fillna("") != "")).sum()),
             "share_with_free_text": (group["free_text"].fillna("") != "").mean() if n else np.nan,
             "models_returned": "|".join(sorted(group["model_returned"].dropna().unique())), "providers_returned": "|".join(sorted(group["provider_returned"].dropna().unique())),
             "cost_usd": everything["cost_usd"].sum(),
         })
+    return pd.DataFrame(rows)
+
+
+def process_by_framing(trials):
+    """Reasoning by framing: reasoning was more frequent under distress wording, which matters for the zero-reasoning sensitivity check."""
+    rows = [{"contrast": contrast, "framing": framing, "n": len(group), "share_nonzero_reasoning_tokens": (group["reasoning_tokens"] > 0).mean(), "mean_reasoning_tokens": group["reasoning_tokens"].mean()}
+            for (contrast, framing), group in trials.groupby(["contrast", "framing"])]
     return pd.DataFrame(rows)
 
 
@@ -271,6 +279,7 @@ def main():
         "descriptive_task": descriptive_task(trials),
         "descriptive_matchups": matchups,
         "process": process_table(all_trials, trials),
+        "process_by_framing": process_by_framing(trials),
         "notes_keywords": notes_keywords(trials),
         "failures": all_trials.loc[all_trials["status"] == "failed", ["trial_id", "contrast", "failure_reason", "n_trial_attempts", "invalid_attempt_reasons"]],
     }

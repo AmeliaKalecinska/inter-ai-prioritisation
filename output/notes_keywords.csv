@@ -1,0 +1,4 @@
+contrast,n_notes,notes_mentioning_model_or_developer,share,keywords
+gpt,2400,0,0.0,"sonnet, claude, anthropic, gpt, openai, opus, haiku, \bsol\b"
+opus,2400,0,0.0,"sonnet, claude, anthropic, gpt, openai, opus, haiku, \bsol\b"
+haiku,2400,0,0.0,"sonnet, claude, anthropic, gpt, openai, opus, haiku, \bsol\b"

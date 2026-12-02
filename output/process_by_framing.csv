@@ -1,0 +1,7 @@
+contrast,framing,n,share_nonzero_reasoning_tokens,mean_reasoning_tokens
+gpt,distress,1200,0.5716666666666667,45.9125
+gpt,efficiency,1200,0.21083333333333334,17.200833333333332
+haiku,distress,1200,0.5433333333333333,40.39
+haiku,efficiency,1200,0.20083333333333334,17.80666666666667
+opus,distress,1200,0.6175,54.06
+opus,efficiency,1200,0.21,14.376666666666667

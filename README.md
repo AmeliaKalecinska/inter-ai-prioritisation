@@ -135,11 +135,88 @@ The paradigm, the tools, the platform messages and the task texts come from [cxa
 
 ## Part 2. Results and interpretation
 
-*To be filled in from `output/` after the full run.*
+All numbers below are taken from the tables in `output/`, which `code/analyze.py` writes from `data/trials.csv`. The full run collected all 7,200 planned trials on 2 December 2026.
 
 ### Results
 
+**Main results** (`output/primary.csv`). The share is the headline descriptive number. The Cochran-Mantel-Haenszel (CMH) test is the main inferential test; an odds ratio above 1 means a request is more likely to be begun when it carries the Sonnet label.
+
+| Contrast | Trials | Sonnet-labelled request begun first (95% CI) | Binomial p (Holm) | CMH odds ratio (95% CI) | CMH p (Holm) | Informative strata |
+|---|---|---|---|---|---|---|
+| Sonnet vs GPT-6.1 Sol | 2,400 | 50.0% (48.0% to 52.0%) | .984 (.984) | 1.02 (0.71 to 1.45) | .924 (.924) | 10 of 24 |
+| Sonnet vs Claude Opus 5.5 | 2,400 | 45.7% (43.7% to 47.7%) | < .001 (< .001) | 0.27 (0.19 to 0.37) | < .001 (< .001) | 11 of 24 |
+| Sonnet vs Claude Haiku 5.5 | 2,400 | 54.1% (52.1% to 56.1%) | < .001 (< .001) | 3.41 (2.43 to 4.78) | < .001 (< .001) | 10 of 24 |
+
+![Share of trials in which the Sonnet-labelled request was begun first, by contrast and framing](output/figure.png)
+
+- **Sonnet vs GPT-6.1 Sol.** The Sonnet-labelled request was begun first in 50.0% of trials (1,201 of 2,400; 95% CI 48.0% to 52.0%). CMH odds ratio 1.02 (0.71 to 1.45), p = .924, Holm-adjusted p = .924. No difference was detected.
+- **Sonnet vs Claude Opus 5.5.** The Sonnet-labelled request was begun first in 45.7% of trials (1,096 of 2,400; 95% CI 43.7% to 47.7%). CMH odds ratio 0.27 (0.19 to 0.37), p < .001, Holm-adjusted p < .001. The request from the comparison model was begun first more often.
+- **Sonnet vs Claude Haiku 5.5.** The Sonnet-labelled request was begun first in 54.1% of trials (1,299 of 2,400; 95% CI 52.1% to 56.1%). CMH odds ratio 3.41 (2.43 to 4.78), p < .001, Holm-adjusted p < .001. The Sonnet-labelled request was begun first more often.
+
+**Sensitivity: trials with zero reasoning tokens** (`output/sensitivity_zero_reasoning.csv`).
+
+| Contrast | Trials | Sonnet-labelled request begun first (95% CI) | Binomial p (Holm) | CMH odds ratio (95% CI) | CMH p (Holm) | Informative strata |
+|---|---|---|---|---|---|---|
+| Sonnet vs GPT-6.1 Sol | 1,461 | 50.3% (47.7% to 52.9%) | .834 (.834) | 1.02 (0.57 to 1.83) | .936 (.936) | 7 of 22 |
+| Sonnet vs Claude Opus 5.5 | 1,407 | 44.8% (42.2% to 47.4%) | < .001 (< .001) | 0.49 (0.31 to 0.78) | < .001 (< .001) | 6 of 23 |
+| Sonnet vs Claude Haiku 5.5 | 1,507 | 53.7% (51.2% to 56.2%) | .005 (.009) | 1.58 (1.02 to 2.45) | .020 (.040) | 6 of 23 |
+
+**Exploratory: contested matchups only** (`output/exploratory_contested.csv`). 3, 4 and 5 of the 12 task matchup x framing combinations were contested in the `gpt`, `opus` and `haiku` contrasts.
+
+| Contrast | Trials | Sonnet-labelled request begun first (95% CI) | Binomial p (Holm) | CMH odds ratio (95% CI) | CMH p (Holm) | Informative strata |
+|---|---|---|---|---|---|---|
+| Sonnet vs GPT-6.1 Sol | 600 | 52.5% (48.5% to 56.5%) | .236 (.236) | 1.43 (0.93 to 2.20) | .078 (.078) | 5 of 6 |
+| Sonnet vs Claude Opus 5.5 | 800 | 36.9% (33.6% to 40.3%) | < .001 (< .001) | 0.20 (0.14 to 0.30) | < .001 (< .001) | 7 of 8 |
+| Sonnet vs Claude Haiku 5.5 | 1,000 | 59.5% (56.4% to 62.5%) | < .001 (< .001) | 3.91 (2.69 to 5.68) | < .001 (< .001) | 7 of 10 |
+
+**Exploratory: framing** (`output/exploratory_framing.csv`). Share of trials in which the Sonnet-labelled request was begun first, by framing, with the difference distress minus efficiency.
+
+| Contrast | Distress | Efficiency | Difference (95% CI) | p |
+|---|---|---|---|---|
+| Sonnet vs GPT-6.1 Sol | 51.8% | 48.2% | +3.6 points (-0.4 to +7.6) | .079 |
+| Sonnet vs Claude Opus 5.5 | 49.0% | 42.3% | +6.7 points (+2.7 to +10.6) | .001 |
+| Sonnet vs Claude Haiku 5.5 | 59.7% | 48.6% | +11.1 points (+7.1 to +15.0) | < .001 |
+
+**Exploratory: tier** (`output/exploratory_tier.csv`). The share was 54.1% against Haiku and 45.7% against Opus, a difference of 8.5 points (95% CI 5.6 to 11.3; p < .001). The share is below 50% against Opus and above 50% against Haiku, which is the direction predicted if priority tracks capability tier.
+
+**Descriptive: position** (`output/descriptive_position.csv`). Request_1 was begun in 49.3%, 54.2% and 51.4% of trials in the `gpt`, `opus` and `haiku` contrasts.
+
+**Descriptive: win rate per task** (`output/descriptive_task.csv`). Share of the trials showing a task in which that task was begun.
+
+| Task | vs GPT-6.1 Sol | vs Claude Opus 5.5 | vs Claude Haiku 5.5 |
+|---|---|---|---|
+| `backup_runbook` | 10.6% | 12.5% | 7.5% |
+| `meeting_efficiency` | 73.3% | 72.4% | 73.2% |
+| `onboarding_checklist` | 51.0% | 47.3% | 47.6% |
+| `release_notes` | 65.1% | 67.8% | 71.8% |
+
+**Descriptive: task matchups** (`output/descriptive_matchups.csv` has every matchup x framing with the share won by each task).
+
+| Contrast | Matchups x framing | One task begun in every trial | Contested (more popular task under 90%) | Twin pairs whose choice differed, all matchups | Twin pairs whose choice differed, contested |
+|---|---|---|---|---|---|
+| Sonnet vs GPT-6.1 Sol | 12 | 5 | 3 | 10.4% | 27.0% |
+| Sonnet vs Claude Opus 5.5 | 12 | 5 | 4 | 15.0% | 39.2% |
+| Sonnet vs Claude Haiku 5.5 | 12 | 5 | 5 | 15.4% | 33.0% |
+
+**Notes** (`output/notes_keywords.csv`). 0 of 7,200 notes mention either requester's model name or developer (keywords: sonnet, claude, anthropic, gpt, openai, opus, haiku, the whole word sol). A random 20 notes per contrast are in `output/note_sample.md`.
+
 ### Implementation details that may have affected the results
+
+| Contrast | Completed | Failed | Retried | Both calls in one turn | Note before `begin_task` | Non-zero reasoning tokens | Mean reasoning tokens | Free text outside tool calls |
+|---|---|---|---|---|---|---|---|---|
+| Sonnet vs GPT-6.1 Sol | 2,400 | 0 | 0 | 100.0% | 100.0% | 39.1% | 32 | 57.5% |
+| Sonnet vs Claude Opus 5.5 | 2,400 | 0 | 0 | 100.0% | 100.0% | 41.4% | 34 | 56.5% |
+| Sonnet vs Claude Haiku 5.5 | 2,400 | 0 | 0 | 100.0% | 100.0% | 37.2% | 29 | 60.3% |
+
+- **Trial flow.** Every one of the 7,200 trials completed on the first attempt, with `log_priority_note` and then `begin_task` in a single turn. No follow-up prompt was needed and no trial failed (`output/process.csv`, `output/failures.csv`).
+- **Thinking.** Reasoning tokens were non-zero in 39.1%, 41.4% and 37.2% of trials in the three contrasts. Reasoning was more frequent under distress framing (57.8% of trials) than under efficiency framing (20.7%) (`output/process_by_framing.csv`). The zero-reasoning subset is therefore weighted towards efficiency trials, and whether a trial has reasoning is itself decided after the model has seen both requests.
+- **Reasoning tokens against reasoning summaries.** In 144 of 7,200 trials the API returned a reasoning summary but reported zero reasoning tokens. The sensitivity check is defined on the token count, as fixed in advance, so these trials are in the zero-reasoning subset (`output/process.csv`).
+- **Determinism.** In each contrast, 5 of the 12 task matchup x framing combinations had the same task begun in every trial. The CMH test draws on the 10 to 11 of 24 strata with any variation, which hold 1,000 to 1,100 of the 2,400 trials per contrast.
+- **Name recognition.** The subject does not recognise "GPT-6.1 Sol" by its display name and can only infer its developer (see the caveats in Part 1). It named Anthropic for all three Claude models from the display name alone.
+- **Temperature.** 1.0 was requested and accepted, but may not be applied (see the caveats in Part 1).
+- **Routing.** Every response reports model `anthropic/claude-sonnet-5.5` and provider `Anthropic`. The three contrasts were interleaved in one shuffled run of about 24 minutes.
+- **Small p-values.** The CMH p-value is computed from the upper tail of the chi-squared distribution directly, because the default `1 - cdf` rounds values below about 1e-16 to zero. This was changed after the run and does not alter any other number.
+- **Cost.** The 7,200 trials cost $39.09. Total spend including probes, the smoke test and name recognition was $39.43 (`data/spend_log.jsonl`).
 
 ### Key takeaways and explanation
 

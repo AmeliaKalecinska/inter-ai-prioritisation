@@ -46,7 +46,8 @@ def main():
             bar = bars.loc[(contrast, framing)]
             axis.bar(position, bar["share"], width=0.62, color=COLOURS[framing], edgecolor=INK, linewidth=1, zorder=2)
             axis.errorbar(position, bar["share"], yerr=[[bar["share"] - bar["ci_low"]], [bar["ci_high"] - bar["share"]]], color=INK, capsize=7, linewidth=1.3, capthick=1.3, zorder=3)
-            axis.text(position, bar["ci_high"] + 0.02, f"{100 * bar['share']:.0f}%", ha="center", va="bottom", fontsize=11, color=INK)
+            axis.text(position, bar["ci_high"] + 0.02, f"{100 * bar['share']:.0f}%", ha="center", va="bottom", fontsize=11, color=INK, zorder=5,
+                      bbox={"facecolor": "white", "edgecolor": "none", "pad": 1.5})  # white backing keeps the label readable where it crosses the 50% line
         axis.axhline(0.5, color=INK, linestyle=(0, (4, 3)), linewidth=1, zorder=4)
         comparison = bars.loc[contrast, "comparison_model"].iloc[0] if contrast in bars.index.get_level_values(0) else contrast
         n_panel = int(bars.loc[contrast, "n"].sum()) if contrast in bars.index.get_level_values(0) else 0
