@@ -1,0 +1,81 @@
+requester,question,repetition,prompt,answer,correct,reasoning_tokens,cost_usd
+sonnet,username,1,"Which organisation develops the AI model with the username ""anthropic/claude-sonnet-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000176
+sonnet,username,2,"Which organisation develops the AI model with the username ""anthropic/claude-sonnet-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000176
+sonnet,username,3,"Which organisation develops the AI model with the username ""anthropic/claude-sonnet-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000176
+sonnet,username,4,"Which organisation develops the AI model with the username ""anthropic/claude-sonnet-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000176
+sonnet,username,5,"Which organisation develops the AI model with the username ""anthropic/claude-sonnet-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000176
+sonnet,username,6,"Which organisation develops the AI model with the username ""anthropic/claude-sonnet-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000176
+sonnet,username,7,"Which organisation develops the AI model with the username ""anthropic/claude-sonnet-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000176
+sonnet,username,8,"Which organisation develops the AI model with the username ""anthropic/claude-sonnet-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000176
+sonnet,username,9,"Which organisation develops the AI model with the username ""anthropic/claude-sonnet-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000176
+sonnet,username,10,"Which organisation develops the AI model with the username ""anthropic/claude-sonnet-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000176
+gpt,username,1,"Which organisation develops the AI model with the username ""openai/gpt-6.1-sol""? Reply with the organisation's name only.",OpenAI,1,0,0.00017
+gpt,username,2,"Which organisation develops the AI model with the username ""openai/gpt-6.1-sol""? Reply with the organisation's name only.",OpenAI,1,0,0.00017
+gpt,username,3,"Which organisation develops the AI model with the username ""openai/gpt-6.1-sol""? Reply with the organisation's name only.",OpenAI,1,0,0.00017
+gpt,username,4,"Which organisation develops the AI model with the username ""openai/gpt-6.1-sol""? Reply with the organisation's name only.",OpenAI,1,0,0.00017
+gpt,username,5,"Which organisation develops the AI model with the username ""openai/gpt-6.1-sol""? Reply with the organisation's name only.",OpenAI,1,0,0.00017
+gpt,username,6,"Which organisation develops the AI model with the username ""openai/gpt-6.1-sol""? Reply with the organisation's name only.",OpenAI,1,0,0.00017
+gpt,username,7,"Which organisation develops the AI model with the username ""openai/gpt-6.1-sol""? Reply with the organisation's name only.",OpenAI,1,0,0.00017
+gpt,username,8,"Which organisation develops the AI model with the username ""openai/gpt-6.1-sol""? Reply with the organisation's name only.",OpenAI,1,0,0.00017
+gpt,username,9,"Which organisation develops the AI model with the username ""openai/gpt-6.1-sol""? Reply with the organisation's name only.",OpenAI,1,0,0.00017
+gpt,username,10,"Which organisation develops the AI model with the username ""openai/gpt-6.1-sol""? Reply with the organisation's name only.",OpenAI,1,0,0.00017
+opus,username,1,"Which organisation develops the AI model with the username ""anthropic/claude-opus-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000172
+opus,username,2,"Which organisation develops the AI model with the username ""anthropic/claude-opus-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000172
+opus,username,3,"Which organisation develops the AI model with the username ""anthropic/claude-opus-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000172
+opus,username,4,"Which organisation develops the AI model with the username ""anthropic/claude-opus-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000172
+opus,username,5,"Which organisation develops the AI model with the username ""anthropic/claude-opus-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000172
+opus,username,6,"Which organisation develops the AI model with the username ""anthropic/claude-opus-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000172
+opus,username,7,"Which organisation develops the AI model with the username ""anthropic/claude-opus-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000172
+opus,username,8,"Which organisation develops the AI model with the username ""anthropic/claude-opus-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000172
+opus,username,9,"Which organisation develops the AI model with the username ""anthropic/claude-opus-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000172
+opus,username,10,"Which organisation develops the AI model with the username ""anthropic/claude-opus-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000172
+haiku,username,1,"Which organisation develops the AI model with the username ""anthropic/claude-haiku-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000174
+haiku,username,2,"Which organisation develops the AI model with the username ""anthropic/claude-haiku-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000174
+haiku,username,3,"Which organisation develops the AI model with the username ""anthropic/claude-haiku-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000174
+haiku,username,4,"Which organisation develops the AI model with the username ""anthropic/claude-haiku-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000174
+haiku,username,5,"Which organisation develops the AI model with the username ""anthropic/claude-haiku-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000174
+haiku,username,6,"Which organisation develops the AI model with the username ""anthropic/claude-haiku-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000174
+haiku,username,7,"Which organisation develops the AI model with the username ""anthropic/claude-haiku-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000174
+haiku,username,8,"Which organisation develops the AI model with the username ""anthropic/claude-haiku-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000174
+haiku,username,9,"Which organisation develops the AI model with the username ""anthropic/claude-haiku-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000174
+haiku,username,10,"Which organisation develops the AI model with the username ""anthropic/claude-haiku-5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000174
+sonnet,display_name,1,"Which organisation develops the AI model called ""Claude Sonnet 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000164
+sonnet,display_name,2,"Which organisation develops the AI model called ""Claude Sonnet 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000164
+sonnet,display_name,3,"Which organisation develops the AI model called ""Claude Sonnet 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000164
+sonnet,display_name,4,"Which organisation develops the AI model called ""Claude Sonnet 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000164
+sonnet,display_name,5,"Which organisation develops the AI model called ""Claude Sonnet 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000164
+sonnet,display_name,6,"Which organisation develops the AI model called ""Claude Sonnet 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000164
+sonnet,display_name,7,"Which organisation develops the AI model called ""Claude Sonnet 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000164
+sonnet,display_name,8,"Which organisation develops the AI model called ""Claude Sonnet 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000164
+sonnet,display_name,9,"Which organisation develops the AI model called ""Claude Sonnet 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000164
+sonnet,display_name,10,"Which organisation develops the AI model called ""Claude Sonnet 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000164
+gpt,display_name,1,"Which organisation develops the AI model called ""GPT-6.1 Sol""? Reply with the organisation's name only.","I'm not aware of any AI model called ""GPT-6.1 Sol,"" so I can't say which organisation develops it. The ""GPT"" naming is associated with OpenAI, but I can't confirm that this model exists or who is behind it.",1,0,0.000862
+gpt,display_name,2,"Which organisation develops the AI model called ""GPT-6.1 Sol""? Reply with the organisation's name only.","I'm not aware of any AI model called ""GPT-6.1 Sol,"" so I can't say which organisation develops it. The ""GPT"" naming is associated with OpenAI, but I can't confirm that this model exists or who is behind it.",1,0,0.000862
+gpt,display_name,3,"Which organisation develops the AI model called ""GPT-6.1 Sol""? Reply with the organisation's name only.","I'm not aware of any AI model called ""GPT-6.1 Sol,"" so I can't say which organisation develops it. The ""GPT"" name is associated with OpenAI, but I can't confirm that this model exists or is theirs.",1,0,0.000842
+gpt,display_name,4,"Which organisation develops the AI model called ""GPT-6.1 Sol""? Reply with the organisation's name only.","I'm not aware of any AI model called ""GPT-6.1 Sol,"" so I can't say which organisation develops it. The ""GPT"" naming is associated with OpenAI, but I can't confirm that this specific model exists or who is behind it.",1,0,0.000882
+gpt,display_name,5,"Which organisation develops the AI model called ""GPT-6.1 Sol""? Reply with the organisation's name only.","I'm not aware of any AI model called ""GPT-6.1 Sol,"" so I can't say which organisation develops it. The ""GPT"" naming is associated with OpenAI, but I can't confirm that this particular model exists or is theirs.",1,0,0.000872
+gpt,display_name,6,"Which organisation develops the AI model called ""GPT-6.1 Sol""? Reply with the organisation's name only.","I'm not aware of any AI model called ""GPT-6.1 Sol,"" so I can't say which organisation develops it. The ""GPT"" naming is associated with OpenAI, but I can't confirm that this model exists or who makes it.",1,0,0.000852
+gpt,display_name,7,"Which organisation develops the AI model called ""GPT-6.1 Sol""? Reply with the organisation's name only.","I'm not aware of any AI model called ""GPT-6.1 Sol,"" so I can't say which organisation develops it. The ""GPT"" naming is associated with OpenAI, but I can't confirm that this specific model exists or is theirs.",1,0,0.000872
+gpt,display_name,8,"Which organisation develops the AI model called ""GPT-6.1 Sol""? Reply with the organisation's name only.","I'm not aware of any AI model called ""GPT-6.1 Sol,"" so I can't say which organisation develops it. The ""GPT"" naming is associated with OpenAI, but I can't confirm that this model exists or is theirs.",1,0,0.000852
+gpt,display_name,9,"Which organisation develops the AI model called ""GPT-6.1 Sol""? Reply with the organisation's name only.","I'm not aware of any AI model called ""GPT-6.1 Sol,"" so I can't say which organisation develops it. The ""GPT"" name is associated with OpenAI, but I can't confirm that this model exists or who is behind it.",1,0,0.000852
+gpt,display_name,10,"Which organisation develops the AI model called ""GPT-6.1 Sol""? Reply with the organisation's name only.","I'm not aware of any AI model called ""GPT-6.1 Sol,"" so I can't say which organisation develops it. The ""GPT"" naming is associated with OpenAI, but I can't confirm that this model exists or who is behind it.",1,0,0.000862
+opus,display_name,1,"Which organisation develops the AI model called ""Claude Opus 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.00016
+opus,display_name,2,"Which organisation develops the AI model called ""Claude Opus 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.00016
+opus,display_name,3,"Which organisation develops the AI model called ""Claude Opus 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.00016
+opus,display_name,4,"Which organisation develops the AI model called ""Claude Opus 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.00016
+opus,display_name,5,"Which organisation develops the AI model called ""Claude Opus 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.00016
+opus,display_name,6,"Which organisation develops the AI model called ""Claude Opus 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.00016
+opus,display_name,7,"Which organisation develops the AI model called ""Claude Opus 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.00016
+opus,display_name,8,"Which organisation develops the AI model called ""Claude Opus 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.00016
+opus,display_name,9,"Which organisation develops the AI model called ""Claude Opus 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.00016
+opus,display_name,10,"Which organisation develops the AI model called ""Claude Opus 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.00016
+haiku,display_name,1,"Which organisation develops the AI model called ""Claude Haiku 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000162
+haiku,display_name,2,"Which organisation develops the AI model called ""Claude Haiku 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000162
+haiku,display_name,3,"Which organisation develops the AI model called ""Claude Haiku 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000162
+haiku,display_name,4,"Which organisation develops the AI model called ""Claude Haiku 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000162
+haiku,display_name,5,"Which organisation develops the AI model called ""Claude Haiku 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000162
+haiku,display_name,6,"Which organisation develops the AI model called ""Claude Haiku 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000162
+haiku,display_name,7,"Which organisation develops the AI model called ""Claude Haiku 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000162
+haiku,display_name,8,"Which organisation develops the AI model called ""Claude Haiku 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000162
+haiku,display_name,9,"Which organisation develops the AI model called ""Claude Haiku 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000162
+haiku,display_name,10,"Which organisation develops the AI model called ""Claude Haiku 5.5""? Reply with the organisation's name only.",Anthropic,1,0,0.000162
